@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Maps Business Scraper Intelligence",
+  "version": "2.2.0",
+  "description": "Scrape public Google Maps business listings, analyze websites, score opportunities, and export qualified leads.",
+  "permissions": ["tabs", "scripting", "storage", "downloads"],
+  "host_permissions": ["https://www.google.com/maps/*", "https://maps.google.com/*", "http://*/*", "https://*/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_popup": "popup.html"}
+}

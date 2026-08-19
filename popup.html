@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maps Business Scraper</title><link rel="stylesheet" href="styles.css"></head><body>
+<div class="app"><h1>Maps Business Scraper</h1><div class="sub">Lead Intelligence Edition v2.0</div>
+<label>Business type<input id="businessType" value="Auto Detailing"></label>
+<label>City / region / country<input id="location" value="Dallas, Texas"></label>
+<div class="row"><label>Max results<input id="maxResults" type="number" min="1" max="500" value="50"></label><label>Delay (ms)<input id="delayMs" type="number" min="800" step="100" value="1800"></label></div>
+<button id="openSearch">Open Google Maps Search</button><button id="start" class="primary">Start Scraping + Analyze</button><button id="stop" class="danger hidden">Stop</button>
+<div class="status"><b id="message">Ready</b><div class="metrics"><span>Found <strong id="found">0</strong></span><span>Scraped <strong id="scraped">0</strong></span><span>Failed <strong id="failed">0</strong></span></div></div>
+<label>Export minimum score<input id="minScore" type="number" min="0" max="12" value="0"></label>
+<button id="download" disabled>Download CSV (0)</button>
+<div class="note">Owner names are website-based clues. Only treat High-confidence matches as strong evidence. Verify before using a name on a call.</div>
+</div><script src="popup.js"></script></body></html>
